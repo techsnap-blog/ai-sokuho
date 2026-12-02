@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2319077760187072" crossorigin="anonymous"></script>
+<title>アプリ解析をAIに任せる「REA」がv7.0.0に。大きな解析結果を要約で返し、全文は後から読める形に — AI速報まとめ</title>
+<meta name="description" content="ソースコードが無いアプリでも仕組みをAIに調べさせられる[REA](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0)が、メジャー版のv7.0.0になった。==大きな解析結果は短い要約で返し、根拠の全文は後から読める==ようになり、起動も軽くなった。解析できるファイルの種類も増えている。">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon.svg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171513">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI速報まとめ">
+<meta property="og:title" content="アプリ解析をAIに任せる「REA」がv7.0.0に。大きな解析結果を要約で返し、全文は後から読める形に — AI速報まとめ">
+<meta property="og:description" content="ソースコードが無いアプリでも仕組みをAIに調べさせられる[REA](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0)が、メジャー版のv7.0.0になった。==大きな解析結果は短い要約で返し、根拠の全文は後から読める==ようになり、起動も軽くなった。解析できるファイルの種類も増えている。">
+<meta property="og:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
+<link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/rea-7-0-0.html">
+<meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/rea-7-0-0.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"アプリ解析をAIに任せる「REA」がv7.0.0に。大きな解析結果を要約で返し、全文は後から読める形に","datePublished":"2026-12-03","dateModified":"2026-12-03","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/rea-7-0-0.html"}</script>
+<link rel="stylesheet" href="../css/tokens.css?v=cc12c893">
+<link rel="stylesheet" href="../css/style.css?v=cc12c893">
+</head>
+<body data-root="../">
+<header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
+<main class="wrap">
+<article class="section article">
+<div class="article-meta"><a href="../ai/claude-code.html">Claude Code</a><span class="badge breaking">重要な変更</span><span>2026-12-03</span></div>
+<h1 class="article-title">アプリ解析をAIに任せる「REA」がv7.0.0に。大きな解析結果を要約で返し、全文は後から読める形に</h1>
+<div class="article-actions"><button class="btn-save" type="button" data-toggle data-key="myai" data-id="claude-code" data-off="My AIに追加" data-on="My AIに追加済み" aria-pressed="false">My AIに追加</button><button class="btn-save" type="button" data-toggle data-key="saved" data-id="rea-7-0-0" data-off="保存" data-on="保存済み" aria-pressed="false">保存</button></div>
+<section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><mark class="hl">大きな解析結果は短い答えで返し、根拠（Evidence）の全文は後からページを分けて読める</mark>ようになった。失敗した処理の途中経過も残る</li><li><mark class="hl">起動時に読み込む量が減り、軽くなった</mark>。JavaScriptの解析は、前の作業の結果を使い回す</li><li>macOSのインストーラ、VS Codeの拡張機能、ゲーム機のROM、機器のファームウェアなども、ネットにつながずに調べられるようになった</li></ul></section>
+<section class="article-block"><h2>何が変わった</h2><p>REAは、Claude CodeなどのAIのコーディング道具に解析ツールをつなぐMCPサーバー（AIが外部ツールとやり取りする仕組み）です。ソースコードが手元に無いアプリでも、機能の仕組みを調べて根拠付きで説明させられます。
+
+v7.0.0でいちばん大きいのは、解析結果の返し方です。大きな解析では、すべてを一度にAIへ渡すと会話がすぐいっぱいになります。v7.0.0では、<mark class="hl">短くまとめた答えを先に返し、根拠の全文は手元に保管して、必要な部分だけ後から読める</mark>ようにしました。途中で失敗した処理でも、そこまでに分かったことが残ります。<mark class="hl">起動時の読み込みも減り、使いたいコマンドだけを必要になってから読み込む</mark>ようになりました。
+
+調べられる対象も増えました。macOSのインストーラ、Debianのパッケージ、VS Codeの拡張機能、ゲーム機のROM、スマホや家電の中で動くファームウェア（機器に組み込まれた基本ソフト）などを、ネットにつながずに中身を確認できます。2つのリリースのフォルダを直接比べて、どのファイルが変わったかも見られます。解析ソフトIDAの公式MCPを画面なしで使う設定にも対応しました。</p></section>
+<section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">すでにREAを使っている人</mark>は、更新前に下の注意点を確認してください。アプリやファームウェアの中身を調べる開発者・セキュリティ担当者にも関係します。</p></section>
+<section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0" target="_blank" rel="noopener">GitHub リリースノート（morluto/rea v7.0.0） ↗</a></p></section>
+<nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/claude-ship.html">Anthropic、プルリクエストのレビュー・修正・承認をClaudeが受け持つ「Claude Ship」をベータ公開</a></li><li><a href="../articles/opencodex.html">CodexやClaude Codeで、GeminiやDeepSeekなど好きな会社のモデルを使えるようにする「opencodex」</a></li><li><a href="../articles/paseo.html">Claude CodeやCodexなど複数のコーディングAIを、PCとスマホから同時に動かして管理する「Paseo」</a></li></ul></nav>
+</article>
+</main>
+<footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
+<script src="../js/app.js?v=cc12c893" defer></script>
+</body>
+</html>
