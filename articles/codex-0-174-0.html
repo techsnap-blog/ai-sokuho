@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2319077760187072" crossorigin="anonymous"></script>
+<title>OpenAI Codex CLI 0.174.0：ターミナルからクラウドの会話を始められるように — AI速報まとめ</title>
+<meta name="description" content="Codex CLIの0.174.0で、==ターミナルから `codex --cloud` でクラウド上の会話を始め、`codex resume --cloud` で開き直せる==ようになりました。手元とクラウドの作業を一覧で見られる画面も加わっています。">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon.svg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171513">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI速報まとめ">
+<meta property="og:title" content="OpenAI Codex CLI 0.174.0：ターミナルからクラウドの会話を始められるように — AI速報まとめ">
+<meta property="og:description" content="Codex CLIの0.174.0で、==ターミナルから `codex --cloud` でクラウド上の会話を始め、`codex resume --cloud` で開き直せる==ようになりました。手元とクラウドの作業を一覧で見られる画面も加わっています。">
+<meta property="og:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
+<link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/codex-0-174-0.html">
+<meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/codex-0-174-0.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"OpenAI Codex CLI 0.174.0：ターミナルからクラウドの会話を始められるように","datePublished":"2026-12-04","dateModified":"2026-12-04","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/codex-0-174-0.html"}</script>
+<link rel="stylesheet" href="../css/tokens.css?v=cc12c893">
+<link rel="stylesheet" href="../css/style.css?v=cc12c893">
+</head>
+<body data-root="../">
+<header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
+<main class="wrap">
+<article class="section article">
+<div class="article-meta"><a href="../ai/codex.html">Codex</a><span class="badge">release</span><span>2026-12-04</span></div>
+<h1 class="article-title">OpenAI Codex CLI 0.174.0：ターミナルからクラウドの会話を始められるように</h1>
+<div class="article-actions"><button class="btn-save" type="button" data-toggle data-key="myai" data-id="codex" data-off="My AIに追加" data-on="My AIに追加済み" aria-pressed="false">My AIに追加</button><button class="btn-save" type="button" data-toggle data-key="saved" data-id="codex-0-174-0" data-off="保存" data-on="保存済み" aria-pressed="false">保存</button></div>
+<section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><mark class="hl">`codex --cloud` でクラウドの会話を始め、`codex resume --cloud` で続きを開ける</mark></li><li>手元の作業とクラウドの作業を、Agent Command Centerでまとめて見られる</li><li>`/status` で使用量や回数制限を、タブ分けした画面で確かめられる</li></ul></section>
+<section class="article-block"><h2>何が変わった</h2><p>Codex（コーディングを手伝うCLI＝コマンドで操作するツール）の0.174.0が公開されました。いちばん大きな変更は、<mark class="hl">ターミナルからクラウドで動く会話を始められる</mark>ようになったことです。`codex --cloud` で新しく始め、`codex resume --cloud` で前の会話を開き直します。どの実行環境を使ったかは、プロジェクトごとに覚えておいてくれます。
+
+手元で動かしている作業とクラウドの作業は、Agent Command Centerという画面でまとめて一覧できます。<mark class="hl">`/diff` で変更内容を会話の横に並べて確認</mark>でき、引用されたファイルは該当する行の範囲が色付きで開きます。考えた過程の要約（推論の要約）は、`/config` で自動・簡潔・詳細・なしから選べます。`/status` は使用量や回数制限、いまの会話で認められている権限を、タブに分けて見せるようになりました。
+
+修正面では、クラウドとの接続が切れても、取りこぼした返事を取り戻し、書きかけの文も残るようになりました。自動でつながらないときは `Ctrl+R` で再接続できます。</p></section>
+<section class="article-block"><h2>誰に関係する</h2><p>Codexを使っている人に関係します。<mark class="hl">パソコンを閉じても作業を続けたい人、クラウドと手元を行き来する人</mark>には便利な更新です。</p></section>
+<section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/openai/codex/releases/tag/rust-v0.174.0" target="_blank" rel="noopener">リリースノート（GitHub） ↗</a></p></section>
+<nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/lazycodex.html">Codexに計画・実行・完了確認の流れを足す「LazyCodex」。大きなプロジェクト向けの拡張セット</a></li><li><a href="../articles/codex-0-172-0.html">OpenAI Codex CLI 0.172.0：検索結果から過去の会話をそのまま開けるように</a></li><li><a href="../articles/codex-0-170-0.html">OpenAI Codex CLI 0.170.0：ターミナル画面からリアルタイムの音声通話ができるように</a></li></ul></nav>
+</article>
+</main>
+<footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
+<script src="../js/app.js?v=cc12c893" defer></script>
+</body>
+</html>
