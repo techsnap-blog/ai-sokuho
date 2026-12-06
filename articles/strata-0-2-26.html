@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2319077760187072" crossorigin="anonymous"></script>
+<title>ローカルAIアプリ「Strata」0.2.26：新モデル「Qwen4-35B-A3B」に対応、長い文書は最大1Mトークン — AI速報まとめ</title>
+<meta name="description" content="自分のパソコンでAIを動かす無料アプリ「Strata」が0.2.26に更新されました。==Qwenシリーズの新しいモデル「Qwen4-35B-A3B」を動かせるようになり==、専用の処理エンジンも加わりました。12月4日には、インストールの不具合を直す追加の更新も出ています。">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon.svg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171513">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI速報まとめ">
+<meta property="og:title" content="ローカルAIアプリ「Strata」0.2.26：新モデル「Qwen4-35B-A3B」に対応、長い文書は最大1Mトークン — AI速報まとめ">
+<meta property="og:description" content="自分のパソコンでAIを動かす無料アプリ「Strata」が0.2.26に更新されました。==Qwenシリーズの新しいモデル「Qwen4-35B-A3B」を動かせるようになり==、専用の処理エンジンも加わりました。12月4日には、インストールの不具合を直す追加の更新も出ています。">
+<meta property="og:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
+<link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-26.html">
+<meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-26.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"ローカルAIアプリ「Strata」0.2.26：新モデル「Qwen4-35B-A3B」に対応、長い文書は最大1Mトークン","datePublished":"2026-12-06","dateModified":"2026-12-06","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-26.html"}</script>
+<link rel="stylesheet" href="../css/tokens.css?v=cc12c893">
+<link rel="stylesheet" href="../css/style.css?v=cc12c893">
+</head>
+<body data-root="../">
+<header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
+<main class="wrap">
+<article class="section article">
+<div class="article-meta"><a href="../ai/strata.html">Strata</a><span class="badge">update</span><span>2026-12-06</span></div>
+<h1 class="article-title">ローカルAIアプリ「Strata」0.2.26：新モデル「Qwen4-35B-A3B」に対応、長い文書は最大1Mトークン</h1>
+<div class="article-actions"><button class="btn-save" type="button" data-toggle data-key="myai" data-id="strata" data-off="My AIに追加" data-on="My AIに追加済み" aria-pressed="false">My AIに追加</button><button class="btn-save" type="button" data-toggle data-key="saved" data-id="strata-0-2-26" data-off="保存" data-on="保存済み" aria-pressed="false">保存</button></div>
+<section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li>Strataが0.2.26に更新。<mark class="hl">新しいモデル「Qwen4-35B-A3B」を動かせるようになった</mark></li><li>Strata独自の形式なら512Kトークン、UnslothのGGUFファイルなら1Mトークンまでの長い文章を扱える</li><li>12月4日の追加更新で、<mark class="hl">公開後に見つかったインストールの不具合を修正</mark>した（WindowsとLinux）</li></ul></section>
+<section class="article-block"><h2>何が変わった</h2><p>手元のパソコンでAIを動かすアプリ<a href="https://strata-ai.net/" target="_blank" rel="noopener">Strata ↗</a>の<a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.26" target="_blank" rel="noopener">0.2.26 ↗</a>が出ました。いちばん大きな変更は、<mark class="hl"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">Qwen4-35B-A3B ↗</a>が動くようになった</mark>ことです。このモデル用に「strata-q4-lite」という専用エンジン（モデルを動かす部品）が加わり、いま使っているエンジンと並べて入ります。
+
+モデルのファイルは2種類から選べます。Strata独自の形式（Compact・Balanced・Ultraの3段階）は512Kトークンまで、Unslothが配布するGGUFファイルは1Mトークンまでの文章を一度に扱えます。トークンはAIが文章を数える単位で、数字が大きいほど長い文書をまとめて読めます。Strata形式でも1Mトークンを扱えるようにする対応は、次のリリースで入る予定です。
+
+動く環境は、NVIDIAのグラフィックボード（WindowsとLinux）、AMDのグラフィックボード（WindowsとLinux）、Apple Silicon搭載のMac（macOS 15以降）です。Intel ArcはLinuxだけで、Windowsはあとの更新で対応します。追加で入れられる機能が2つあり、MTPの下書きファイルは答えの中身を変えずに返答を速くします。Loopアドオンは、AIに自分の考えをもう一度見直させる機能で、遅くなるため最初はオフです。
+
+12月4日には追加の更新（Control 0.1.74.1）が出ました。<mark class="hl">WindowsとLinuxで公開後に見つかったインストールの不具合を直し</mark>、画像の読み取り機能を選ぶとダウンロードが止まる問題などが解消されています。アプリは次の更新確認で自動的に取り込みます。</p></section>
+<section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">Strataで自分のパソコンのAIを使っている人</mark>、特に新しいQwen4を手元で試したい人に関係します。</p></section>
+<section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/Niko1221/Strata/releases/tag/v0.2.26" target="_blank" rel="noopener">Strata 0.2.26 リリースノート（GitHub） ↗</a></p></section>
+<nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/strata-0-2-25.html">ローカルAIアプリ「Strata」0.2.25：新モデル「Ling-3.2-Air」に対応、Inkling 2 Miniは長い文書に強く</a></li><li><a href="../articles/strata-what-it-does.html">大きなAIを自分のPCで動かせる無料アプリ「Strata」でできること</a></li><li><a href="../articles/anthropic-openai-cryptography-statement.html">AnthropicとOpenAIが共同声明。未公開のAIを試すなかで、ネットを守る暗号の弱点が見つかった</a></li></ul></nav>
+</article>
+</main>
+<footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
+<script src="../js/app.js?v=cc12c893" defer></script>
+</body>
+</html>
