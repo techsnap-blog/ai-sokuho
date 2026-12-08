@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2319077760187072" crossorigin="anonymous"></script>
+<title>ローカルAIアプリ「Strata」0.2.29：Qwen4の返答が約7%速く、選べる高速化「DFlash2」と小さめのモデルを追加 — AI速報まとめ</title>
+<meta name="description" content="自分のパソコンでAIを動かす無料アプリ「Strata」が0.2.29に更新されました。==Qwen4-35B-A3Bの返答が、答えの中身を変えずにおおむね7%前後速くなり==、さらに速くできる「DFlash2」を自分で選べるようになりました。今回の更新はNVIDIAのグラフィックボード（WindowsとLinux）向けです。">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon.svg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171513">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI速報まとめ">
+<meta property="og:title" content="ローカルAIアプリ「Strata」0.2.29：Qwen4の返答が約7%速く、選べる高速化「DFlash2」と小さめのモデルを追加 — AI速報まとめ">
+<meta property="og:description" content="自分のパソコンでAIを動かす無料アプリ「Strata」が0.2.29に更新されました。==Qwen4-35B-A3Bの返答が、答えの中身を変えずにおおむね7%前後速くなり==、さらに速くできる「DFlash2」を自分で選べるようになりました。今回の更新はNVIDIAのグラフィックボード（WindowsとLinux）向けです。">
+<meta property="og:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
+<link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-29.html">
+<meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-29.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"ローカルAIアプリ「Strata」0.2.29：Qwen4の返答が約7%速く、選べる高速化「DFlash2」と小さめのモデルを追加","datePublished":"2026-12-09","dateModified":"2026-12-09","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-29.html"}</script>
+<link rel="stylesheet" href="../css/tokens.css?v=cc12c893">
+<link rel="stylesheet" href="../css/style.css?v=cc12c893">
+</head>
+<body data-root="../">
+<header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
+<main class="wrap">
+<article class="section article">
+<div class="article-meta"><a href="../ai/strata.html">Strata</a><span class="badge">update</span><span>2026-12-09</span></div>
+<h1 class="article-title">ローカルAIアプリ「Strata」0.2.29：Qwen4の返答が約7%速く、選べる高速化「DFlash2」と小さめのモデルを追加</h1>
+<div class="article-actions"><button class="btn-save" type="button" data-toggle data-key="myai" data-id="strata" data-off="My AIに追加" data-on="My AIに追加済み" aria-pressed="false">My AIに追加</button><button class="btn-save" type="button" data-toggle data-key="saved" data-id="strata-0-2-29" data-off="保存" data-on="保存済み" aria-pressed="false">保存</button></div>
+<section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li>Qwenが配布する「下書き」用のファイルが新しくなり、<mark class="hl">Qwen4-35B-A3Bの返答が答えを変えずに速くなった</mark>（測定ではおよそ6.2%〜13%）</li><li>NVIDIAのRTX 20シリーズ以降では、<mark class="hl">さらに速い下書き方式「DFlash2」を選べる</mark>（測定で最大1.25倍）</li><li>13.4 GBから使える小さめのQwen4がアプリの一覧に出るようになり、答えが空になる不具合も直った</li></ul></section>
+<section class="article-block"><h2>何が変わった</h2><p>手元のパソコンでAIを動かすアプリStrataの<a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.29" target="_blank" rel="noopener">0.2.29 ↗</a>が出ました。今回の更新はNVIDIAのグラフィックボード（WindowsとLinux）向けで、MacとIntel Arcにはあとで届きます。アプリの「Update」を押すか、モデルを起動すると自動で更新されます。
+
+いちばん大きな変化は速さです。Strataは、先に小さな仕組みで答えの続きを予想し、それを本体のモデルで確かめて速く返す「下書き」の仕組み（MTP）を使っています。Qwenが12月7日にこの下書き用のファイルを新しくしたため、<mark class="hl">Qwen4-35B-A3Bの返答が、答えの中身は同じまま速くなりました</mark>。公開された測定では、カードやモデルの種類によって+6.2%から+13%の伸びでした。すでに入れているモデルにも、次に起動したときに新しいファイルが入ります。
+
+RTX 20シリーズ以降のNVIDIAのカードでは、別の下書き方式DFlash2を選べるようになりました。初めて使うときに0.8 GBのファイルを取りに行きます。測定では、RTX PRO 6000で1.25倍の速さになっています。選ばなければ、これまでと何も変わりません。
+
+ほかに、ISTA-DASLabが作った小さめのQwen4（13.4 GB、15.5 GB、16.6 GB）が、これまでのコマンド操作だけでなくアプリのモデル一覧にも出るようになりました。思考の直後にコードを書き始めると答えが空になる不具合も直り、IQ3_XXSでは60回中16回起きていた空の答えが、220回中0回になりました。</p></section>
+<section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">NVIDIAのグラフィックボードでStrataを使い、Qwen4を動かしている人</mark>に関係します。グラフィックボードのメモリが少なめで、小さいQwen4を試したい人にも役立ちます。</p></section>
+<section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/Niko1221/Strata/releases/tag/v0.2.29" target="_blank" rel="noopener">Strata 0.2.29 リリースノート（GitHub） ↗</a></p></section>
+<nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/strata-0-2-26.html">ローカルAIアプリ「Strata」0.2.26：新モデル「Qwen4-35B-A3B」に対応、長い文書は最大1Mトークン</a></li><li><a href="../articles/strata-0-2-25.html">ローカルAIアプリ「Strata」0.2.25：新モデル「Ling-3.2-Air」に対応、Inkling 2 Miniは長い文書に強く</a></li><li><a href="../articles/strata-what-it-does.html">大きなAIを自分のPCで動かせる無料アプリ「Strata」でできること</a></li></ul></nav>
+</article>
+</main>
+<footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
+<script src="../js/app.js?v=cc12c893" defer></script>
+</body>
+</html>
