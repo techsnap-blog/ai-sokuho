@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2319077760187072" crossorigin="anonymous"></script>
+<title>ローカルAIアプリ「Strata」0.2.37：Qwen4が幅広いグラフィックボードとMacで速く。RTX 5070では生成が2倍以上 — AI速報まとめ</title>
+<meta name="description" content="自分のパソコンでAIを動かす無料アプリ「Strata」の[0.2.37](https://github.com/Niko1221/Strata/releases/tag/v0.2.37)が出ました。==Qwen4-35B-A3Bが、NVIDIA・AMD・Intelのグラフィックボードと、AppleシリコンのMacで速くなっています==。設定を変えなくても、更新するだけで効果が出ます。">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon.svg">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#171513">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI速報まとめ">
+<meta property="og:title" content="ローカルAIアプリ「Strata」0.2.37：Qwen4が幅広いグラフィックボードとMacで速く。RTX 5070では生成が2倍以上 — AI速報まとめ">
+<meta property="og:description" content="自分のパソコンでAIを動かす無料アプリ「Strata」の[0.2.37](https://github.com/Niko1221/Strata/releases/tag/v0.2.37)が出ました。==Qwen4-35B-A3Bが、NVIDIA・AMD・Intelのグラフィックボードと、AppleシリコンのMacで速くなっています==。設定を変えなくても、更新するだけで効果が出ます。">
+<meta property="og:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
+<link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-37.html">
+<meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-37.html">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"ローカルAIアプリ「Strata」0.2.37：Qwen4が幅広いグラフィックボードとMacで速く。RTX 5070では生成が2倍以上","datePublished":"2026-12-22","dateModified":"2026-12-22","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-37.html"}</script>
+<link rel="stylesheet" href="../css/tokens.css?v=cc12c893">
+<link rel="stylesheet" href="../css/style.css?v=cc12c893">
+</head>
+<body data-root="../">
+<header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
+<main class="wrap">
+<article class="section article">
+<div class="article-meta"><a href="../ai/strata.html">Strata</a><span class="badge">update</span><span>2026-12-22</span></div>
+<h1 class="article-title">ローカルAIアプリ「Strata」0.2.37：Qwen4が幅広いグラフィックボードとMacで速く。RTX 5070では生成が2倍以上</h1>
+<div class="article-actions"><button class="btn-save" type="button" data-toggle data-key="myai" data-id="strata" data-off="My AIに追加" data-on="My AIに追加済み" aria-pressed="false">My AIに追加</button><button class="btn-save" type="button" data-toggle data-key="saved" data-id="strata-0-2-37" data-off="保存" data-on="保存済み" aria-pressed="false">保存</button></div>
+<section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><mark class="hl">Qwen4-35B-A3Bの読み込みと文章の生成が、設定なしで速くなった</mark></li><li>メモリ12 GBのRTX 5070（Windows）では、<mark class="hl">会話文の生成が毎秒47.2から111.5トークンに上がった</mark>（開発元の測定）</li><li>高速化の仕組み「DFlash 2」が、選ばなくても最初から使われるようになった</li></ul></section>
+<section class="article-block"><h2>何が変わった</h2><p>手元のパソコンでAIを動かすアプリStrataの<a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.37" target="_blank" rel="noopener">0.2.37 ↗</a>は、Qwen4-35B-A3Bの速さと安定性に絞った更新です。アプリの「Update」を押すと新しくなります。
+
+伸びが特に大きいのは、メモリが12 GBのRTX 5070をWindowsで使う場合です。<mark class="hl">小さめの「Compact-v3」モデルで、会話文の生成が毎秒47.2トークンから111.5トークンになりました</mark>（コマンドから動かしたときの測定）。トークンは文章を細かく区切った単位です。入力した文章の読み込みも、6.41倍に上がっています。
+
+ほかのグラフィックボードでも速くなりました。同じモデルで4Kトークンの文章を読み込む速さは、RTX 3060で30.5%増、RTX 4090で2.24倍、AMDのRX 6700 XTで1.99倍、IntelのArc Pro B70で3.30倍です。Macでは、M5 Maxで測った結果が公開されています。
+
+答えの続きを先に予想して速く返す「DFlash 2」は、0.2.29では自分で選ぶ機能でしたが、今回の測定では最初からオンになっています。答えの中身は、使わない場合と同じだと確かめているそうです。
+
+メモリが23 GB未満のNVIDIAのカードでは、画像を読む処理を標準でCPUに任せるようになりました。空いた約1.5 GiBのメモリを、文章の処理に回します。</p></section>
+<section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">StrataでQwen4を動かしている人</mark>に関係します。メモリが12 GB前後のグラフィックボードを使っている人は、特に違いが出やすい更新です。</p></section>
+<section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/Niko1221/Strata/releases/tag/v0.2.37" target="_blank" rel="noopener">Strata 0.2.37 リリースノート（GitHub） ↗</a></p></section>
+<nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/strata-0-2-29.html">ローカルAIアプリ「Strata」0.2.29：Qwen4の返答が約7%速く、選べる高速化「DFlash2」と小さめのモデルを追加</a></li><li><a href="../articles/strata-0-2-26.html">ローカルAIアプリ「Strata」0.2.26：新モデル「Qwen4-35B-A3B」に対応、長い文書は最大1Mトークン</a></li><li><a href="../articles/strata-0-2-25.html">ローカルAIアプリ「Strata」0.2.25：新モデル「Ling-3.2-Air」に対応、Inkling 2 Miniは長い文書に強く</a></li></ul></nav>
+</article>
+</main>
+<footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
+<script src="../js/app.js?v=cc12c893" defer></script>
+</body>
+</html>
