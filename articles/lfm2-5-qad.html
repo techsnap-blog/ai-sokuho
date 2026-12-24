@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/lfm2-5-qad.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/lfm2-5-qad.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"小型AI「LFM2.5」に4bit軽量版が登場。メモリを抑えたまま精度をほぼ元通りに","datePublished":"2026-08-20","dateModified":"2026-08-20","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/lfm2-5-qad.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
-<link rel="stylesheet" href="../css/style.css?v=6df0b107">
+<link rel="stylesheet" href="../css/tokens.css?v=4813bca9">
+<link rel="stylesheet" href="../css/style.css?v=4813bca9">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -36,11 +36,12 @@
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li>LFM2.5の<mark class="hl">4bit軽量版（Q4_0）が、精度を保つ新手法「QAD」で作り直された</mark></li><li><mark class="hl">軽さはそのままに、精度は元の約97%まで回復</mark>（4サイズとも96〜97%台）</li><li>対象は230M・350M・1.2B・2.6Bの4サイズ。<mark class="hl">重み（中身のデータ）はHugging Faceで公開</mark></li></ul></section>
 <section class="article-block"><h2>何が変わった</h2><p>AIを軽くする定番の方法に「量子化」があります。これは、AIの中身の数値を粗く（例：16bit→4bit）して<mark class="hl">データ量とメモリを大きく減らす</mark>やり方ですが、粗くする分だけ精度が落ちるのが弱点でした。今回Liquid AIは「QAD（量子化を見越して学習し直す蒸留）」という手法を使い、<mark class="hl">軽い4bit版でも精度をほぼ元通りに戻したLFM2.5のQ4_0版</mark>を公開しました。精度は元の高精度版（BF16）と比べて、230Mが97.1%、350Mが96.5%、1.2Bが97.4%、2.6Bが96.6%を維持しています。<mark class="hl">4bitの軽さ・省メモリはそのままに、精度低下だけを抑えた</mark>のがポイントです。重みはHugging Faceで配布されています。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p>スマホや小型機器で動くAIを組み込む開発者に関係します。<mark class="hl">メモリの少ない端末でも、精度をあまり落とさずに動かせる</mark>ようになるため、端末内で完結するアプリを作りやすくなります。</p></section>
+
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://www.liquid.ai/blog/qad" target="_blank" rel="noopener">公式（Liquid AI Blog: LFM2.5 Q4_0 Quantization-Aware Distillation） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/lfm3.html">Liquid AIが小型AI「LFM3」を公開。約1GBで動く文章モデルと、画像・音声・全部入りのモデルをそろえる</a></li><li><a href="../articles/lfm-what-it-does.html">LFM（Liquid AI）でできることまとめ：スマホなど端末上だけで動く小型AIに強い</a></li><li><a href="../articles/claude-constitution-v2.html">Claudeの行動の指針「憲法」が改定。ほかのAIと働くときのルールが加わる</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=6df0b107" defer></script>
+<script src="../js/app.js?v=4813bca9" defer></script>
 </body>
 </html>

@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-25.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-25.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"ローカルAIアプリ「Strata」0.2.25：新モデル「Ling-3.2-Air」に対応、Inkling 2 Miniは長い文書に強く","datePublished":"2026-12-04","dateModified":"2026-12-04","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/strata-0-2-25.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
-<link rel="stylesheet" href="../css/style.css?v=6df0b107">
+<link rel="stylesheet" href="../css/tokens.css?v=4813bca9">
+<link rel="stylesheet" href="../css/style.css?v=4813bca9">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -36,11 +36,12 @@
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li>Strataが0.2.25に更新（2026年12月3日）。<mark class="hl">新しいモデル「Ling-3.2-Air」（inclusionAI製）を動かせるようになった</mark>。画像も読める</li><li>Ling-3.2-Airは86.85GBのダウンロードで、VRAM 12GB以上のグラフィックボードかMacで動く</li><li><mark class="hl">Inkling 2 Miniは、どのグラフィックボードでも128Kトークン（長い文書をまとめて読める長さ）で起動</mark>するようになった</li></ul></section>
 <section class="article-block"><h2>何が変わった</h2><p>手元のパソコンでAIを動かすアプリ<a href="https://strata-ai.net/" target="_blank" rel="noopener">Strata ↗</a>の<a href="https://github.com/Niko1221/Strata/releases/tag/v0.2.25" target="_blank" rel="noopener">0.2.25 ↗</a>が出ました。いちばん大きな変更は、<mark class="hl">inclusionAIのモデル「Ling-3.2-Air」に対応した</mark>ことです。NVIDIA・AMD・IntelのグラフィックボードとApple Silicon搭載のMacで動き、画像を読み取れます。扱える文章の長さは標準で128Kトークンまでです。答えを先読みして速くする仕組み（MTP）も付いていて、効果がある環境ではStrataが自動で有効にします。</p><p>Ling-3.2-Airのダウンロードは1回で86.85GBです。VRAM（グラフィックボードのメモリ）12GB以上か、Macで動きます。パソコン本体のメモリは128GBあると最も速く、64GBでも動きますが遅くなります。開発者の測定では、短い質問への返答速度がRTX 5090で毎秒約113トークン、RTX 4090や3090で毎秒58トークンでした（メモリ128GB以上のパソコン）。</p><p>Inkling 2 Miniは、<mark class="hl">どのグラフィックボードでも128Kトークンの長さから起動</mark>し、メモリが足りないときだけ短くするようになりました。メモリからあふれた会話はディスクに保存され（最大8GB、NVIDIAでは標準で有効）、次のやり取りで読み直さずに済みます。AMDのRadeon AI PRO R9700で128Kトークンの文書を読ませた場合、返答速度は毎秒15.3トークンから29.4トークンに上がりました。</p><p>Intel Arcへの対応も進みました。QwenとInklingのモデル向けに処理を作り直し、Ling-3.2-AirもIntelで動きます。Arc A750 8GB（Linux）では、Inklingの返答速度が毎秒2.2トークンから5.0トークンに、文章の読み込みが毎秒59トークンから111トークンに上がりました。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">Strataで自分のパソコンのAIを使っている人</mark>、特にメモリの多いパソコンやMac、Intel Arcのグラフィックボードを使っている人に関係します。</p></section>
+<section class="article-block"><h2>注意点</h2><p>速度はいずれも開発者が自分の環境で測った値です。Ling-3.2-Airはダウンロードが大きく、快適に使うには多くのメモリが要ります。</p></section>
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/Niko1221/Strata/releases/tag/v0.2.25" target="_blank" rel="noopener">Strata 0.2.25 リリースノート（GitHub） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/strata-0-2-37.html">ローカルAIアプリ「Strata」0.2.37：Qwen4が幅広いグラフィックボードとMacで速く。RTX 5070では生成が2倍以上</a></li><li><a href="../articles/strata-0-2-29.html">ローカルAIアプリ「Strata」0.2.29：Qwen4の返答が約7%速く、選べる高速化「DFlash2」と小さめのモデルを追加</a></li><li><a href="../articles/strata-0-2-26.html">ローカルAIアプリ「Strata」0.2.26：新モデル「Qwen4-35B-A3B」に対応、長い文書は最大1Mトークン</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=6df0b107" defer></script>
+<script src="../js/app.js?v=4813bca9" defer></script>
 </body>
 </html>

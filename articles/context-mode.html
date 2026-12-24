@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/context-mode.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/context-mode.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"コーディングAIが読み込む量を減らす無料プラグイン「Context Mode」。Claude CodeやCodexなど11種類に対応","datePublished":"2026-12-16","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/context-mode.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
-<link rel="stylesheet" href="../css/style.css?v=6df0b107">
+<link rel="stylesheet" href="../css/tokens.css?v=4813bca9">
+<link rel="stylesheet" href="../css/style.css?v=4813bca9">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -36,11 +36,12 @@
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">Context Mode ↗</a>は、コーディングAIが読んだファイルやコマンドの結果を、<mark class="hl">全部ではなく必要な部分だけ会話に入れる</mark>プラグイン</li><li>公式の計測では、大きな出力について、<mark class="hl">AIに渡る量が元の出力より中央値で99.4%小さくなった</mark></li><li>データは自分のPCの中だけに置き、利用状況も外へ送らない。プラグイン本体は無料</li></ul></section>
 <section class="article-block"><h2>何が変わった</h2><p>Claude Codeのようなコーディングエージェント（自分でファイルを読み、コマンドを実行しながらプログラムを書くAI）は、読んだ結果をすべて会話の記憶（コンテキスト）にため込みます。大きなログやウェブページを読むと記憶の枠がすぐ埋まり、長い作業を続けにくくなります。</p><p>Context Modeは、その作業をPCの中の隔離された場所（サンドボックス）で実行し、結果をSQLite（手元で動く小さなデータベース）に保存します。<mark class="hl">AIには、そこから探し出した必要な部分だけが渡ります</mark>。大量のデータは、AIが短いプログラムを書いて処理し、その答えだけを受け取ります。公式の計測では、10KB以上の出力があった36の場面で、AIに渡った量が元より中央値で99.4%小さくなりました。</p><p>インストールしたあとはインターネットにつながなくても動き、使用状況のデータも外へ送らないとしています。Claude Codeでは「claude plugin marketplace add mksglu/context-mode」と「claude plugin install context-mode@context-mode」の2つのコマンドで入れられます。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">Claude Code・Codex・Gemini CLIなどで長い作業をしていて、AIの会話の記憶がすぐいっぱいになる人</mark>に向いています。</p></section>
+<section class="article-block"><h2>注意点</h2><p>動かすにはNode.js 24.15.0以上が必要で、Windowsでは Git for Windows も入れます。ライセンスは、無料で使えて一部の使い方だけを制限する「Elastic License 2.0」です。会話全体を記録して共有する「Context Mode Gateway」は、別の有料サービスです。</p></section>
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">GitHub（mksglu/context-mode） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/phonebox.html">使わなくなったAndroidスマホを、パソコンの状態やAIの作業を映す卓上パネルにする無料アプリ「PhoneBox」</a></li><li><a href="../articles/ardia.html">Claude CodeやCodexから操作できる無料ブラウザ「Ardia」。広告ブロック内蔵、Arcからの引っ越しにも対応</a></li><li><a href="../articles/claude-octopus.html">同じ作業を複数のAIに任せて意見の食い違いを見つける「Claude Octopus」。Claude CodeにCodexやCopilotの目を足す無料プラグイン</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=6df0b107" defer></script>
+<script src="../js/app.js?v=4813bca9" defer></script>
 </body>
 </html>

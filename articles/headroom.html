@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/headroom.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/headroom.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"AIに渡すログやツールの出力を手元で圧縮する「Headroom」。Claude CodeやCodexのトークンを節約","datePublished":"2026-10-14","dateModified":"2026-10-14","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/headroom.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
-<link rel="stylesheet" href="../css/style.css?v=6df0b107">
+<link rel="stylesheet" href="../css/tokens.css?v=4813bca9">
+<link rel="stylesheet" href="../css/style.css?v=4813bca9">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -36,11 +36,12 @@
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><a href="https://github.com/headroomlabs-ai/headroom" target="_blank" rel="noopener">Headroom ↗</a>は、<mark class="hl">AIが読む大量のログや検索結果を、送る前に手元で短くする</mark>道具</li><li>公式の測定では、<mark class="hl">障害調査で57%、コードの把握で42%のトークンを削減</mark>。繰り返しの多いデータほどよく縮む</li><li>「headroom wrap claude」のように<mark class="hl">1行でClaude CodeやCodexに組み込める</mark></li></ul></section>
 <section class="article-block"><h2>何が変わった</h2><p>AIのコーディング道具は、コマンドの実行結果やログ、検索結果をそのまま読み込むため、トークン（処理した文字の量）をたくさん使います。Headroomは、それらをAIに届く前に圧縮する仕組みです。<mark class="hl">JSON、ソースコード、文章など中身の種類を見分けて、それぞれに合った方法で縮めます</mark>。元のデータは手元に保存されるので、AIが全文を必要としたときは取り出せます。使い方は、Pythonなどのプログラムに組み込む方法、中継役（プロキシ）として動かす方法、MCPサーバー（AIが外部ツールとやり取りする仕組み）として使う方法があります。もっとも手軽なのは「headroom wrap claude」のような1行のコマンドで、Claude Code、Codex、Copilot、Cursorなどを圧縮経由で起動できます。元に戻すときは「headroom unwrap」を使います。公式の測定では、障害調査で57%、コードの把握で42%、GitHubの課題整理で30%、コード検索で21%トークンが減りました。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">AIのコーディング道具で長いログや大量の検索結果を扱い、利用量や費用が気になる人</mark>に向いています。</p></section>
+<section class="article-block"><h2>注意点</h2><p>削減率は公式の測定によるもので、文章や情報が詰まった出力はあまり縮まないと説明されています。headroomコマンドはPython版（PyPI）にだけ含まれ、npm版はプログラムに組み込むためのライブラリです。</p></section>
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/headroomlabs-ai/headroom" target="_blank" rel="noopener">GitHub（headroomlabs-ai/headroom） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/phonebox.html">使わなくなったAndroidスマホを、パソコンの状態やAIの作業を映す卓上パネルにする無料アプリ「PhoneBox」</a></li><li><a href="../articles/ardia.html">Claude CodeやCodexから操作できる無料ブラウザ「Ardia」。広告ブロック内蔵、Arcからの引っ越しにも対応</a></li><li><a href="../articles/claude-octopus.html">同じ作業を複数のAIに任せて意見の食い違いを見つける「Claude Octopus」。Claude CodeにCodexやCopilotの目を足す無料プラグイン</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=6df0b107" defer></script>
+<script src="../js/app.js?v=4813bca9" defer></script>
 </body>
 </html>

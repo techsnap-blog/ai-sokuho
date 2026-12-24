@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/lazycodex.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/lazycodex.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Codexに計画・実行・完了確認の流れを足す「LazyCodex」。大きなプロジェクト向けの拡張セット","datePublished":"2026-12-04","dateModified":"2026-12-04","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/lazycodex.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
-<link rel="stylesheet" href="../css/style.css?v=6df0b107">
+<link rel="stylesheet" href="../css/tokens.css?v=4813bca9">
+<link rel="stylesheet" href="../css/style.css?v=4813bca9">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -36,11 +36,12 @@
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><a href="https://github.com/code-yeongyu/lazycodex" target="_blank" rel="noopener">LazyCodex ↗</a>は、Codexに<mark class="hl">複数の役割のAIと決まった作業手順</mark>を足す無料の拡張セット</li><li>`$ulw-plan` で計画を書かせ、`$start-work` で計画のチェック項目が全部終わるまで実行させる</li><li>`$init-deep` で、フォルダごとの説明書（AGENTS.md）を作り、大きなプロジェクトでもAIが迷いにくくする</li></ul></section>
 <section class="article-block"><h2>何が変わった</h2><p>LazyCodexは、別のAIツール向けに作られて人気の拡張「OmO（oh-my-openagent）」を、Codexで使えるようにまとめたものです。テキストエディタのNeovimを使いやすく整えた「LazyVim」にならって名付けられています。導入は `npx lazycodex-ai install` の1行で、`npx lazycodex-ai doctor` で入ったかどうかを確かめられます。</p><p>中心になるのは3つのコマンドです。`$ulw-plan` は作るものの計画を書くだけで、コードには触りません。`$start-work` は<mark class="hl">計画のチェック項目が全部終わるまで作業を続けます</mark>。`$ulw-loop` は、結果が確かめられるまで作業を繰り返します（上限は通常100回、ultraworkモードで500回）。</p><p>`$init-deep` を使うと、プロジェクトの中の複雑なフォルダを選んで、その近くに説明書（AGENTS.md）を書き出します。あとから作業するAIが、どこに何があるかをつかみやすくなります。調べ物担当や計画担当などの役割を持つAIも追加され、作業の種類に応じて使うモデルを自動で選び分けます。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">Codexで大きめのプロジェクトを進めていて、計画から完了まで手順を決めて任せたい人</mark>に向いています。</p></section>
+<section class="article-block"><h2>注意点</h2><p>作業を繰り返す仕組みのため、AIの利用量が増えやすい点に注意してください。<code>--codex-autonomous</code> を付けて入れると、確認なしで動く自律モードになります。ライセンスはMITです。</p></section>
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/code-yeongyu/lazycodex" target="_blank" rel="noopener">GitHub（code-yeongyu/lazycodex） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/codex-0-174-0.html">OpenAI Codex CLI 0.174.0：ターミナルからクラウドの会話を始められるように</a></li><li><a href="../articles/codex-0-172-0.html">OpenAI Codex CLI 0.172.0：検索結果から過去の会話をそのまま開けるように</a></li><li><a href="../articles/codex-0-170-0.html">OpenAI Codex CLI 0.170.0：ターミナル画面からリアルタイムの音声通話ができるように</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=6df0b107" defer></script>
+<script src="../js/app.js?v=4813bca9" defer></script>
 </body>
 </html>

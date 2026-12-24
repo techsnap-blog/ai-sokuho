@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/h3-facerefine.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/h3-facerefine.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Hailuo H3で小さく崩れた顔を直すComfyUI拡張「ComfyUI-H3-FaceRefine」","datePublished":"2026-08-20","dateModified":"2026-08-20","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/h3-facerefine.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
-<link rel="stylesheet" href="../css/style.css?v=6df0b107">
+<link rel="stylesheet" href="../css/tokens.css?v=4813bca9">
+<link rel="stylesheet" href="../css/style.css?v=4813bca9">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -36,11 +36,12 @@
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><mark class="hl">H3動画の「小さく崩れた顔」だけを直す</mark>ComfyUI（動画AIを部品をつないで動かす無料ツール）用の拡張</li><li><mark class="hl">1コマずつ顔を検出して拡大→H3で再生成→元に戻す</mark>ので、顔以外はそのまま</li><li>無料・オープンソース。顔の追従・切り出し・貼り戻しを自動化（<a href="https://github.com/Carasibana/ComfyUI-H3-FaceRefine" target="_blank" rel="noopener">GitHub ↗</a>）</li></ul></section>
 <section class="article-block"><h2>何が変わった</h2><p>Hailuo AIの動画モデル「H3」は、人物の顔が画面の中で小さい（頭が画面のごく一部しか占めない）ときに、顔がつぶれて見えることがあります。この拡張は、<mark class="hl">動画の1コマ（フレーム）ごとに顔を自動で見つけ、その部分を画面いっぱいに拡大してからH3で描き直し、元の位置に貼り戻します</mark>。顔の部分だけを高い解像度で作り直すイメージで、それ以外の映像はそのまま保てます。仕組みは、ComfyUIで定番の顔補正（ltdrdataのImpact PackのFaceDetailer）の考え方を動画向けに応用したものです。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p>ComfyUIでHailuo H3を使い、<mark class="hl">引きの構図で顔が崩れるのが気になる</mark>人に向いています。人物中心の動画づくりで効果が出やすく、ローカルでH3を動かせる環境が前提です。</p></section>
+
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/Carasibana/ComfyUI-H3-FaceRefine" target="_blank" rel="noopener">GitHub（Carasibana/ComfyUI-H3-FaceRefine） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/minimax-m4.html">MiniMaxが新しい大規模モデル「M4」を発表。総パラメータ2.74兆、重みも数週間以内に公開予定</a></li><li><a href="../articles/hailuo-h3-image.html">MiniMax、画像の生成と編集ができる「MiniMax-H3-Image」を公開。参考画像は最大16枚</a></li><li><a href="../articles/hailuo-h3-max.html">fal、MiniMax H3を高速化した「H3 Max」を公開。待ち時間を短くした動画生成</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=6df0b107" defer></script>
+<script src="../js/app.js?v=4813bca9" defer></script>
 </body>
 </html>

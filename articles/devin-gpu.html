@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/devin-gpu.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/devin-gpu.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"DevinのクラウドでGPUが使えるように。ゲームや3Dの動作確認までAIが自分でできる","datePublished":"2026-12-06","dateModified":"2026-12-06","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/devin-gpu.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
-<link rel="stylesheet" href="../css/style.css?v=6df0b107">
+<link rel="stylesheet" href="../css/tokens.css?v=4813bca9">
+<link rel="stylesheet" href="../css/style.css?v=4813bca9">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -36,11 +36,12 @@
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li>Devinのクラウド上の作業用パソコン（仮想マシン）で、<mark class="hl">NVIDIAのGPU「T4」が使えるようになった</mark></li><li>ゲーム開発・3Dなどの映像処理・機械学習・科学計算の作業が対象。ほかのGPUも順次増やす予定</li><li>Devinは自分のマシンにGPUがあるかを分かっていて、<mark class="hl">作業の途中で必要になればGPUを求められる</mark></li></ul></section>
 <section class="article-block"><h2>何が変わった</h2><p>Devinはコードを書くだけでなく、作ったものを自分で動かし、結果を見て直すAIです。ただ、これまでクラウド上の作業用パソコンは、Macを除いて映像をハードウェアで描く仕組みがありませんでした。ゲームのコードは作れても、実際に遊んで確かめるのは遅すぎて、見た目の不具合をDevinが直すことができなかったといいます。</p><p>今回、<mark class="hl">GPU付きの作業用パソコンを1台ずつ、本物のNVIDIA T4を丸ごと使える形で用意</mark>しました。Cognitionの例では、Devinが作ったMinecraftのMODで、カワウソの動きがCPUだけではカクカクだったのに対し、T4付きのマシンでは滑らかに動きました。GPUは1つの作業が終わるたびに中身を消して点検し、それから次の作業に回します。</p><p>Devinの画面をブラウザで見る仕組みも作り直しました。動きの速いゲームでも途切れにくいよう、画面の変化を動画として送る方式に変えています。開発者はDevinが作業する様子を見ながら、必要なときに操作を代わることができます。</p><p>あわせて、個人でゲームを作る開発者向けの支援プログラムも始めました。申し込むと$9,000を超えるDevinのクレジット（利用枠）がもらえ、成長が速いゲームなら最大$65kまで増えます。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">Devinでゲーム・グラフィック・機械学習の開発をしているチーム</mark>や、個人でゲームを作っている開発者に関係します。</p></section>
+<section class="article-block"><h2>注意点</h2><p>GPUを使う作業は、一時停止するとファイル・入れた部品・コードの変更は残りますが、動かしていたプログラムは止まります。GPU利用の料金は、この発表には書かれていません。</p></section>
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://devin.ai/blog/devin-gets-a-gpu" target="_blank" rel="noopener">Devin Blog（Devin Gets a GPU） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/devin-claude-fable-5-2.html">Devin（旧Windsurf）で「Claude Fable 5.2」が使えるように。開発元のテストで1位</a></li><li><a href="../articles/devin-gemini-4-argon.html">Devin（旧Windsurf）で「Gemini 4 Argon」が使えるように。10月27日まで定価の75%引き</a></li><li><a href="../articles/windsurf-now-devin-desktop.html">AIコードエディタ「Windsurf」が「Devin Desktop」に改称。開発元Cognitionの製品へ統合</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=6df0b107" defer></script>
+<script src="../js/app.js?v=4813bca9" defer></script>
 </body>
 </html>

@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/h3-longmedia.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/h3-longmedia.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"少ないVRAMでH3の長尺動画を作る省メモリ拡張「H3 LongMedia」","datePublished":"2026-08-20","dateModified":"2026-08-20","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/h3-longmedia.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
-<link rel="stylesheet" href="../css/style.css?v=6df0b107">
+<link rel="stylesheet" href="../css/tokens.css?v=4813bca9">
+<link rel="stylesheet" href="../css/style.css?v=4813bca9">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -36,11 +36,12 @@
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><mark class="hl">VRAM(グラフィックボードの作業用メモリ)が少ないPCでも、H3で長い動画・音声を作れる</mark>ようにする省メモリ拡張</li><li><mark class="hl">メモリ不足で落ちる前に処理量を自動調整する仕組み</mark>や、映像を分割して処理する工夫で、8〜16GB程度でも長尺を狙える</li><li>画像・映像・音声の参照に対応し、<mark class="hl">声に口の動きを合わせるリップシンクも可能</mark>。無料・オープンソース(Apache 2.0)</li></ul></section>
 <section class="article-block"><h2>何が変わった</h2><p>H3で長い動画を作ろうとすると、<mark class="hl">VRAM(グラフィックボードが計算に使うメモリ)が足りずに途中で止まりやすい</mark>という壁があります。この拡張は、計算の途中データを小分けにして流す方式や、<mark class="hl">データを軽い形式(INT8など)に圧縮して持つ</mark>工夫、映像を分割して処理する方式などで、<mark class="hl">必要なVRAMを抑えて長尺の生成を可能にします</mark>。さらに<mark class="hl">メモリが尽きそうになる前に処理の規模を自動で調整して、途中で落ちるのを防ぐ仕組み</mark>も備えます。複数クリップの計画、映像の一部を参照した編集、ループ生成、そして<mark class="hl">声に合わせて口を動かすリップシンク</mark>にも対応します。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">高価なグラフィックボードを持たず、手持ちのPCでH3の長尺動画に挑戦したい人</mark>に向いています。目安は8〜16GBのVRAM(作る長さによる)で、ComfyUIの動的VRAM機能を有効にしておく必要があります。現在の安定版はv0.4.2です。</p></section>
+
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/vizart-vj/ComfyUI-MiniMax-H3-LongMedia" target="_blank" rel="noopener">GitHub（vizart-vj/ComfyUI-MiniMax-H3-LongMedia） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/minimax-m4.html">MiniMaxが新しい大規模モデル「M4」を発表。総パラメータ2.74兆、重みも数週間以内に公開予定</a></li><li><a href="../articles/hailuo-h3-image.html">MiniMax、画像の生成と編集ができる「MiniMax-H3-Image」を公開。参考画像は最大16枚</a></li><li><a href="../articles/hailuo-h3-max.html">fal、MiniMax H3を高速化した「H3 Max」を公開。待ち時間を短くした動画生成</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=6df0b107" defer></script>
+<script src="../js/app.js?v=4813bca9" defer></script>
 </body>
 </html>
