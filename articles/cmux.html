@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2319077760187072" crossorigin="anonymous"></script>
 <title>AIエージェントの「呼び出し」を見逃さないMacのターミナル「cmux」。縦タブと通知で複数の作業を並行できる — AI速報まとめ</title>
-<meta name="description" content="[cmux](https://github.com/manaflow-ai/cmux)は、==Claude CodeなどのAIエージェントが返事を待っているとき、タブや画面を光らせて知らせる==Mac用の無料ターミナルです。縦に並ぶタブに作業フォルダやブランチが表示され、複数のAIを並行して動かすときに迷いにくくなります。">
+<meta name="description" content="cmuxは、Claude CodeなどのAIエージェントが返事を待っているとき、タブや画面を光らせて知らせるMac用の無料ターミナルです。縦に並ぶタブに作業フォルダやブランチが表示され、複数のAIを並行して動かすときに迷いにくくなります。">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/icon.svg">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="AI速報まとめ">
 <meta property="og:title" content="AIエージェントの「呼び出し」を見逃さないMacのターミナル「cmux」。縦タブと通知で複数の作業を並行できる — AI速報まとめ">
-<meta property="og:description" content="[cmux](https://github.com/manaflow-ai/cmux)は、==Claude CodeなどのAIエージェントが返事を待っているとき、タブや画面を光らせて知らせる==Mac用の無料ターミナルです。縦に並ぶタブに作業フォルダやブランチが表示され、複数のAIを並行して動かすときに迷いにくくなります。">
+<meta property="og:description" content="cmuxは、Claude CodeなどのAIエージェントが返事を待っているとき、タブや画面を光らせて知らせるMac用の無料ターミナルです。縦に並ぶタブに作業フォルダやブランチが表示され、複数のAIを並行して動かすときに迷いにくくなります。">
 <meta property="og:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/cmux.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/cmux.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"AIエージェントの「呼び出し」を見逃さないMacのターミナル「cmux」。縦タブと通知で複数の作業を並行できる","datePublished":"2026-12-04","dateModified":"2026-12-04","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/cmux.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=cc12c893">
-<link rel="stylesheet" href="../css/style.css?v=cc12c893">
+<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
+<link rel="stylesheet" href="../css/style.css?v=6df0b107">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -34,17 +34,13 @@
 <h1 class="article-title">AIエージェントの「呼び出し」を見逃さないMacのターミナル「cmux」。縦タブと通知で複数の作業を並行できる</h1>
 <div class="article-actions"><button class="btn-save" type="button" data-toggle data-key="myai" data-id="claude-code" data-off="My AIに追加" data-on="My AIに追加済み" aria-pressed="false">My AIに追加</button><button class="btn-save" type="button" data-toggle data-key="saved" data-id="cmux" data-off="保存" data-on="保存済み" aria-pressed="false">保存</button></div>
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><a href="https://github.com/manaflow-ai/cmux" target="_blank" rel="noopener">cmux ↗</a>は、AIエージェント向けに作られたMac用ターミナル（コマンドを打つ黒い画面のアプリ）</li><li><mark class="hl">AIが確認や返事を待っていると、画面の枠が青く光り、タブにも印が付く</mark></li><li>Claude Codeのチーム機能（複数のAIで分担する機能）を、コマンド1つで画面分割して動かせる</li></ul></section>
-<section class="article-block"><h2>何が変わった</h2><p>cmuxは、Ghostty（速さで人気のターミナル）の部品をもとに作られた、Mac専用のターミナルアプリです。Claude Codeのように、AIがターミナルで作業する道具を複数同時に動かす人を想定しています。
-
-いちばんの特徴は通知です。<mark class="hl">AIが確認を求めているときは画面の枠が青く光り、タブも目立つ表示になります</mark>。たまった通知は一覧で見られ、最新の未読へすぐ移れます。左側の縦タブには、作業中のgitブランチ、関連するプルリクエストの状態、作業フォルダ、最新の通知が並びます。画面は縦にも横にも分割できます。
-
-アプリの中にブラウザを開いてターミナルと並べることもできます。ChromeやFirefoxなど20以上のブラウザからログイン情報を取り込めるので、ブラウザ側もログインした状態で始められます。`cmux claude-teams` を使うと、Claude Codeのチーム機能をコマンド1つで動かせて、分担するAIがそれぞれ分割画面に並びます。</p></section>
+<section class="article-block"><h2>何が変わった</h2><p>cmuxは、Ghostty（速さで人気のターミナル）の部品をもとに作られた、Mac専用のターミナルアプリです。Claude Codeのように、AIがターミナルで作業する道具を複数同時に動かす人を想定しています。</p><p>いちばんの特徴は通知です。<mark class="hl">AIが確認を求めているときは画面の枠が青く光り、タブも目立つ表示になります</mark>。たまった通知は一覧で見られ、最新の未読へすぐ移れます。左側の縦タブには、作業中のgitブランチ、関連するプルリクエストの状態、作業フォルダ、最新の通知が並びます。画面は縦にも横にも分割できます。</p><p>アプリの中にブラウザを開いてターミナルと並べることもできます。ChromeやFirefoxなど20以上のブラウザからログイン情報を取り込めるので、ブラウザ側もログインした状態で始められます。`cmux claude-teams` を使うと、Claude Codeのチーム機能をコマンド1つで動かせて、分担するAIがそれぞれ分割画面に並びます。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">MacでClaude Codeなどを複数同時に動かしていて、どれが止まっているか見落としがちな人</mark>に向いています。</p></section>
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/manaflow-ai/cmux" target="_blank" rel="noopener">GitHub（manaflow-ai/cmux） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/phonebox.html">使わなくなったAndroidスマホを、パソコンの状態やAIの作業を映す卓上パネルにする無料アプリ「PhoneBox」</a></li><li><a href="../articles/ardia.html">Claude CodeやCodexから操作できる無料ブラウザ「Ardia」。広告ブロック内蔵、Arcからの引っ越しにも対応</a></li><li><a href="../articles/claude-octopus.html">同じ作業を複数のAIに任せて意見の食い違いを見つける「Claude Octopus」。Claude CodeにCodexやCopilotの目を足す無料プラグイン</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=cc12c893" defer></script>
+<script src="../js/app.js?v=6df0b107" defer></script>
 </body>
 </html>

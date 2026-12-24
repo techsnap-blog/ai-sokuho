@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2319077760187072" crossorigin="anonymous"></script>
 <title>初めて見るプログラムの全体像を図で読める無料プラグイン「Understand Anything」。Claude CodeやCodexなどで使える — AI速報まとめ</title>
-<meta name="description" content="[Understand Anything](https://github.com/KnowifyLab/Understand-Anything)は、プログラムや資料をAIに読ませて、==ファイルや関数のつながりを、クリックで調べられる図（知識グラフ）にする==無料プラグイン。Claude Code・Codex・Cursor・Copilot・Gemini CLIなどで使える。">
+<meta name="description" content="Understand Anythingは、プログラムや資料をAIに読ませて、ファイルや関数のつながりを、クリックで調べられる図（知識グラフ）にする無料プラグイン。Claude Code・Codex・Cursor・Copilot・Gemini CLIなどで使える。">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/icon.svg">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="AI速報まとめ">
 <meta property="og:title" content="初めて見るプログラムの全体像を図で読める無料プラグイン「Understand Anything」。Claude CodeやCodexなどで使える — AI速報まとめ">
-<meta property="og:description" content="[Understand Anything](https://github.com/KnowifyLab/Understand-Anything)は、プログラムや資料をAIに読ませて、==ファイルや関数のつながりを、クリックで調べられる図（知識グラフ）にする==無料プラグイン。Claude Code・Codex・Cursor・Copilot・Gemini CLIなどで使える。">
+<meta property="og:description" content="Understand Anythingは、プログラムや資料をAIに読ませて、ファイルや関数のつながりを、クリックで調べられる図（知識グラフ）にする無料プラグイン。Claude Code・Codex・Cursor・Copilot・Gemini CLIなどで使える。">
 <meta property="og:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/knowifylab-understand-anything.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/knowifylab-understand-anything.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"初めて見るプログラムの全体像を図で読める無料プラグイン「Understand Anything」。Claude CodeやCodexなどで使える","datePublished":"2026-12-19","dateModified":"2026-12-19","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/knowifylab-understand-anything.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=cc12c893">
-<link rel="stylesheet" href="../css/style.css?v=cc12c893">
+<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
+<link rel="stylesheet" href="../css/style.css?v=6df0b107">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -34,19 +34,13 @@
 <h1 class="article-title">初めて見るプログラムの全体像を図で読める無料プラグイン「Understand Anything」。Claude CodeやCodexなどで使える</h1>
 <div class="article-actions"><button class="btn-save" type="button" data-toggle data-key="myai" data-id="claude-code" data-off="My AIに追加" data-on="My AIに追加済み" aria-pressed="false">My AIに追加</button><button class="btn-save" type="button" data-toggle data-key="saved" data-id="knowifylab-understand-anything" data-off="保存" data-on="保存済み" aria-pressed="false">保存</button></div>
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><a href="https://github.com/KnowifyLab/Understand-Anything" target="_blank" rel="noopener">Understand Anything ↗</a>は、<mark class="hl">プログラム全体をAIに分析させ、つながりを図にしてブラウザで見せる</mark>プラグイン</li><li>図の点（ファイルや関数）を選ぶと、<mark class="hl">何をしている部分かを平易な英語の説明で読める</mark>。日本語での説明にも対応</li><li>変更がどこに影響するかを、手を入れる前に確かめられる。プラグイン本体はMITライセンスで無料</li></ul></section>
-<section class="article-block"><h2>何が変わった</h2><p>新しいチームに入ったら、プログラムが20万行あった。どこから読めばいいのか分からない。Understand Anythingは、そんな場面のためのプラグインです。
-
-Claude Codeのようなコーディングエージェント（自分でファイルを読み、プログラムを書くAI）に、プロジェクト全体を分析させます。複数のAIが手分けして、すべてのファイル・関数・クラスと、その依存関係を調べ上げ、知識グラフ（ものとものの関係を点と線で表した図）にまとめます。<mark class="hl">結果はブラウザで開く操作画面に表示され、拡大・検索・クリックで中身を確かめられます</mark>。
-
-図の点を選ぶと、そのコードと関係する部分、平易な説明が表示されます。API・データ・画面といった役割ごとに色分けされ、依存関係の順に全体を案内するツアーも自動で作られます。<mark class="hl">変更を確定する前に、その変更がどこまで影響するかも確かめられます</mark>。プログラムだけでなく、Wikiのような資料の集まりも図にできます。
-
-Claude Codeでは「/plugin marketplace add KnowifyLab/Understand-Anything」で入れられます。説明の言語は英語のほか、日本語・中国語・韓国語などを選べます。</p></section>
+<section class="article-block"><h2>何が変わった</h2><p>新しいチームに入ったら、プログラムが20万行あった。どこから読めばいいのか分からない。Understand Anythingは、そんな場面のためのプラグインです。</p><p>Claude Codeのようなコーディングエージェント（自分でファイルを読み、プログラムを書くAI）に、プロジェクト全体を分析させます。複数のAIが手分けして、すべてのファイル・関数・クラスと、その依存関係を調べ上げ、知識グラフ（ものとものの関係を点と線で表した図）にまとめます。<mark class="hl">結果はブラウザで開く操作画面に表示され、拡大・検索・クリックで中身を確かめられます</mark>。</p><p>図の点を選ぶと、そのコードと関係する部分、平易な説明が表示されます。API・データ・画面といった役割ごとに色分けされ、依存関係の順に全体を案内するツアーも自動で作られます。<mark class="hl">変更を確定する前に、その変更がどこまで影響するかも確かめられます</mark>。プログラムだけでなく、Wikiのような資料の集まりも図にできます。</p><p>Claude Codeでは「/plugin marketplace add KnowifyLab/Understand-Anything」で入れられます。説明の言語は英語のほか、日本語・中国語・韓国語などを選べます。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p><mark class="hl">初めて触るプログラムの全体像を早くつかみたい人</mark>や、チームに入ったばかりの開発者に向いています。</p></section>
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/KnowifyLab/Understand-Anything" target="_blank" rel="noopener">GitHub（KnowifyLab/Understand-Anything） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/phonebox.html">使わなくなったAndroidスマホを、パソコンの状態やAIの作業を映す卓上パネルにする無料アプリ「PhoneBox」</a></li><li><a href="../articles/ardia.html">Claude CodeやCodexから操作できる無料ブラウザ「Ardia」。広告ブロック内蔵、Arcからの引っ越しにも対応</a></li><li><a href="../articles/claude-octopus.html">同じ作業を複数のAIに任せて意見の食い違いを見つける「Claude Octopus」。Claude CodeにCodexやCopilotの目を足す無料プラグイン</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=cc12c893" defer></script>
+<script src="../js/app.js?v=6df0b107" defer></script>
 </body>
 </html>

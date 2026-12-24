@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2319077760187072" crossorigin="anonymous"></script>
 <title>Qwen、画像・動画・字幕・音声をすべてコードで作る研究「Qwen-SVG」を発表。あとから部品ごとに直せる — AI速報まとめ</title>
-<meta name="description" content="AlibabaのQwenチームが、==画像も動画も字幕も音声も、1つのSVGファイル（図形をコードで書く画像形式）の中にコードとして作る==研究「[Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)」を発表した。点の集まりの絵ではなく部品ごとの記述になるため、あとから形や色を直しやすい。">
+<meta name="description" content="AlibabaのQwenチームが、画像も動画も字幕も音声も、1つのSVGファイル（図形をコードで書く画像形式）の中にコードとして作る研究「Qwen-SVG」を発表した。点の集まりの絵ではなく部品ごとの記述になるため、あとから形や色を直しやすい。">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/icon.svg">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="AI速報まとめ">
 <meta property="og:title" content="Qwen、画像・動画・字幕・音声をすべてコードで作る研究「Qwen-SVG」を発表。あとから部品ごとに直せる — AI速報まとめ">
-<meta property="og:description" content="AlibabaのQwenチームが、==画像も動画も字幕も音声も、1つのSVGファイル（図形をコードで書く画像形式）の中にコードとして作る==研究「[Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)」を発表した。点の集まりの絵ではなく部品ごとの記述になるため、あとから形や色を直しやすい。">
+<meta property="og:description" content="AlibabaのQwenチームが、画像も動画も字幕も音声も、1つのSVGファイル（図形をコードで書く画像形式）の中にコードとして作る研究「Qwen-SVG」を発表した。点の集まりの絵ではなく部品ごとの記述になるため、あとから形や色を直しやすい。">
 <meta property="og:image" content="https://techsnap-blog.github.io/ai-sokuho/assets/og-default.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,8 +23,8 @@
 <link rel="canonical" href="https://techsnap-blog.github.io/ai-sokuho/articles/qwen-svg.html">
 <meta property="og:url" content="https://techsnap-blog.github.io/ai-sokuho/articles/qwen-svg.html">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"NewsArticle","headline":"Qwen、画像・動画・字幕・音声をすべてコードで作る研究「Qwen-SVG」を発表。あとから部品ごとに直せる","datePublished":"2026-12-16","dateModified":"2026-12-16","publisher":{"@type":"Organization","name":"AI速報まとめ"},"mainEntityOfPage":"https://techsnap-blog.github.io/ai-sokuho/articles/qwen-svg.html"}</script>
-<link rel="stylesheet" href="../css/tokens.css?v=cc12c893">
-<link rel="stylesheet" href="../css/style.css?v=cc12c893">
+<link rel="stylesheet" href="../css/tokens.css?v=6df0b107">
+<link rel="stylesheet" href="../css/style.css?v=6df0b107">
 </head>
 <body data-root="../">
 <header class="site-header"><a class="brand" href="../index.html">AI速報まとめ</a></header>
@@ -34,15 +34,13 @@
 <h1 class="article-title">Qwen、画像・動画・字幕・音声をすべてコードで作る研究「Qwen-SVG」を発表。あとから部品ごとに直せる</h1>
 <div class="article-actions"><button class="btn-save" type="button" data-toggle data-key="myai" data-id="qwen" data-off="My AIに追加" data-on="My AIに追加済み" aria-pressed="false">My AIに追加</button><button class="btn-save" type="button" data-toggle data-key="saved" data-id="qwen-svg" data-off="保存" data-on="保存済み" aria-pressed="false">保存</button></div>
 <section class="article-block"><h2>30秒でわかる</h2><ul class="tldr"><li><a href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">Qwen-SVG ↗</a>は、<mark class="hl">画像・動画・文字・音声を、どれもコード（文字で書いた設計図）として作る</mark>研究</li><li>形は線と図形、光と影はグラデーション、動きはアニメーションの指定、音は数字の並びで書き、<mark class="hl">1つのSVGファイルにまとめてブラウザで再生できる</mark></li><li>まだ研究の段階で、READMEにはモデルの配布や試せるデモの案内は見当たらない</li></ul></section>
-<section class="article-block"><h2>何が変わった</h2><p>ふつうの画像生成AIは、点（ピクセル）の集まりとして絵を出力します。Qwen-SVGは、<mark class="hl">SVGというウェブで使われる図形の書き方で、絵をコードとして書き出します</mark>。線や図形で形を、グラデーションで光と影を描き、アニメーションの指定で物を動かします。文字は文字として並べ、書道の筆づかいは線の形で表します。音声も波の形を表す数字の並びとしてコードに書き、ブラウザの中で動くJavaScript（ウェブページ用のプログラム）がそれを音に戻す仕組みです。
-
-ざっくり言うと、<mark class="hl">絵・動き・字幕・声が全部「読めて直せる設計図」になる</mark>という考え方です。公式の例では、お茶を飲む場面の絵・動き・字幕・声を1つのSVGファイルにまとめ、ブラウザで開くだけで音つきで再生しています。部品ごとにまとまっているので、特定の部分だけを探して直しやすいとされます。</p></section>
+<section class="article-block"><h2>何が変わった</h2><p>ふつうの画像生成AIは、点（ピクセル）の集まりとして絵を出力します。Qwen-SVGは、<mark class="hl">SVGというウェブで使われる図形の書き方で、絵をコードとして書き出します</mark>。線や図形で形を、グラデーションで光と影を描き、アニメーションの指定で物を動かします。文字は文字として並べ、書道の筆づかいは線の形で表します。音声も波の形を表す数字の並びとしてコードに書き、ブラウザの中で動くJavaScript（ウェブページ用のプログラム）がそれを音に戻す仕組みです。</p><p>ざっくり言うと、<mark class="hl">絵・動き・字幕・声が全部「読めて直せる設計図」になる</mark>という考え方です。公式の例では、お茶を飲む場面の絵・動き・字幕・声を1つのSVGファイルにまとめ、ブラウザで開くだけで音つきで再生しています。部品ごとにまとまっているので、特定の部分だけを探して直しやすいとされます。</p></section>
 <section class="article-block"><h2>誰に関係する</h2><p>AIで図やイラスト、短いアニメーションを作る人や、生成した画像をあとから細かく直したい人に関係します。今すぐ使える製品ではなく、研究の発表です。</p></section>
 <section class="article-block"><h2>公式情報</h2><p><a class="btn-official" href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">GitHub（QwenLM/Qwen-SVG） ↗</a></p></section>
 <nav class="article-block related" aria-label="関連記事"><h2>関連記事</h2><ul class="related-list"><li><a href="../articles/loushang.html">複数のAIを使い分けて開発を任せる「loushang」。GPT・Claude・Qwenなどを切り替えられるコーディング用ツール</a></li><li><a href="../articles/imp.html">RTX 5090一枚で動くAIサーバー「imp」。手元のPCでAIエージェントを速く動かす</a></li><li><a href="../articles/rapid-mlx.html">MacでAIを高速に動かす無料エンジン「Rapid-MLX」。Ollama比4.2倍をうたう</a></li></ul></nav>
 </article>
 </main>
 <footer class="site-footer-legal"><nav class="footer-nav"><a href="../privacy.html">プライバシーポリシー</a><a href="../about.html">運営者情報</a><a href="../contact.html">お問い合わせ</a></nav><p class="footer-copy">© 2026 AI速報まとめ</p></footer>
-<script src="../js/app.js?v=cc12c893" defer></script>
+<script src="../js/app.js?v=6df0b107" defer></script>
 </body>
 </html>
